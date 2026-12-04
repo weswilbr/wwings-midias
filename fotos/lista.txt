@@ -1,2 +1,4 @@
-bg-arvore.png https://wwings.sistemasww.com.br/v/39ae36d368ea4769.png
-bg-guirlanda.png https://wwings.sistemasww.com.br/v/64acb07f8da976b2.png
+bg-loja.png https://wwings.sistemasww.com.br/v/53d0923df326b1bc.png
+bg-mesa.png https://wwings.sistemasww.com.br/v/e4143f2d970936fd.png
+0121-azulclaro.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-mc-0121-31-azul-claro-2-b54d53fceb5f4911a417695479250094-1024-1024.png
+0121-cafe.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-mc-0121-21-cafe-1-9b845dc55f613d93aa17695477905796-1024-1024.png
