@@ -1,4 +1,10 @@
-bg-loja.png https://wwings.sistemasww.com.br/v/53d0923df326b1bc.png
-bg-mesa.png https://wwings.sistemasww.com.br/v/e4143f2d970936fd.png
-0121-azulclaro.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-mc-0121-31-azul-claro-2-b54d53fceb5f4911a417695479250094-1024-1024.png
-0121-cafe.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-mc-0121-21-cafe-1-9b845dc55f613d93aa17695477905796-1024-1024.png
+0898-vinho.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-gola-careca-mc-0898-18-vinho-1-40a34dfcd11d84d1e917960639586547-1024-1024.png
+0898-bege.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-gola-careca-mc-0898-10-bege-2-ed3911e709200055e017960727696155-1024-1024.png
+0898-marrom.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-gola-careca-mc-0898-12-marrom-2-1ea00927ff74cc8dfc17960728224087-1024-1024.png
+6315-caqui.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/calca-6315-20-caqui-2-4e75df52ee1a9590b717471396083455-1024-1024.jpg
+6315-caramelo.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/calca-6315-22-caramelo-2-613698105c0910c33717471431051886-1024-1024.jpg
+0920-preto.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0920-06-preto-2-7f27830b59fc28f78217852690801564-1024-1024.png
+0920-marinho.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0920-50-marinho-1-777a81c0235ecfb25a17852713948898-1024-1024.png
+6172-vermelho.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/fem-mc-6172-40-vermelho-2-e2b371ec4e32d605c017551098367639-1024-1024.jpg
+0505-azul.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/fem-ml-0505-02-azul-1-9bc5d120320c3ce58017797173375828-1024-1024.jpg
+0505-rose.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/fem-ml-0505-ds-rose-db2696d145b22ec19717797164187748-1024-1024.jpg
