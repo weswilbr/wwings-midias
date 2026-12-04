@@ -1,1 +1,2 @@
-logo.png https://acdn-us.mitiendanube.com/stores/001/863/110/themes/common/logo-1007469209-1631536762-70c5880a88d46cd93ecbc7f65b2276471631536763.png
+bg-arvore.png https://wwings.sistemasww.com.br/v/39ae36d368ea4769.png
+bg-guirlanda.png https://wwings.sistemasww.com.br/v/64acb07f8da976b2.png
