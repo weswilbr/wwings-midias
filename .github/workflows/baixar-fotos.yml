@@ -1,0 +1,28 @@
+name: Baixar fotos de produto
+on:
+  push:
+    paths: ['fotos/lista.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar
+        run: |
+          mkdir -p fotos/src
+          while read -r nome url; do
+            [ -z "$nome" ] && continue
+            case "$nome" in \#*) continue;; esac
+            curl -fsSL --max-time 60 -o "fotos/src/$nome" "$url" || echo "falhou $nome"
+          done < fotos/lista.txt
+          ls -la fotos/src
+      - name: Commit
+        run: |
+          git config user.name "wwings-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add fotos/src
+          git diff --cached --quiet || git commit -m "Fotos de produto baixadas"
+          git push
