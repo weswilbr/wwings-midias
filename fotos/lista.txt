@@ -1,5 +1,3 @@
-0885-marinho.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/0885ca1-fcc4d59ab4d5f8e3ec17960651926196-1024-1024.jpg
-0885-ocre.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/0885ca2-2fca1e1c6f5ffca74b17960707295727-1024-1024.jpg
-0885-oliva.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/0885-camisa-masculina-mc-gola-careca-lisa-m9-verde-oliva-668c477360ad0724c417960713495939-1024-1024.jpg
-0121-verde.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-mc-0121-11-verde-2-2ef93c95918014112217695468474730-1024-1024.png
-0121-bege.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-mc-0121-10-bege-2-35d13f272855cbf52c17695460561938-1024-1024.png
+ia-0646-ceia.png https://wwings.sistemasww.com.br/v/5ca5f816481e2d4d.png
+ia-0121-varanda.png https://wwings.sistemasww.com.br/v/99322fa14eff960e.png
+ia-0885-presente.png https://wwings.sistemasww.com.br/v/f8d444e0c6e49d0f.png
