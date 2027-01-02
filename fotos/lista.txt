@@ -1,1 +1,8 @@
-0885-rose.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/0885-camisa-masculina-mc-gola-careca-ds-rose-1-bf2dd27036f7ec650617960717680367-1024-1024.png
+chk-0646-azulclaro.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0646-31-azul-claro-3-e-calca-0801-06-preto-a77feaedc5495e8b5217885488170406-1024-1024.png
+chk-0646-marinho.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0646-50-marinho-3-81f5d7edceb464091d17885497082886-1024-1024.png
+chk-0646-azulstone.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0646-96-azul-stone-2-f7b4c24133e69dbbbb17885501011515-1024-1024.png
+chk-0646-azulbb.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0646-td-azul-bb-1-ec348e0efccea3367317885502637379-1024-1024.png
+chk-0646-azulescuro.png https://acdn-us.mitiendanube.com/stores/001/863/110/products/mas-ml-0646-d3-azul-escuro-2-d9f6c395fffc58ede317885504084560-1024-1024.png
+chk-0885-marinho.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/0885ca1-fcc4d59ab4d5f8e3ec17960651926196-1024-1024.jpg
+chk-0885-ocre.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/0885ca2-2fca1e1c6f5ffca74b17960707295727-1024-1024.jpg
+chk-0885-oliva.jpg https://acdn-us.mitiendanube.com/stores/001/863/110/products/0885-camisa-masculina-mc-gola-careca-lisa-m9-verde-oliva-668c477360ad0724c417960713495939-1024-1024.jpg
